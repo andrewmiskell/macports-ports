@@ -74,10 +74,8 @@ subport ${devel_name} {
     destroot.target     ${destroot}${prefix}/share
     destroot.keepdirs   ${destroot}${prefix}/share
     destroot.destdir
-    depends_lib         port:${devel_name}-headers
+    depends_build       port:${devel_name}-headers
     depends_run         port:${devel_name}-libs
-    # Ensure install always brings in headers as a "build" dependency
-    license-append      NoMirror
     # List of dependent subports
     set devel_deps      "${devel_name}-headers ${devel_name}-libs\
                          ${devel_name}-symlib"
@@ -109,6 +107,7 @@ subport ${devel_name}-libs {
     conflicts           ${name}
     build.target        all
     destroot.target     install-lib
+    depends_lib         port:${devel_name}-headers
     test.target         test_all_unv
     set need_handoff    true
 }
