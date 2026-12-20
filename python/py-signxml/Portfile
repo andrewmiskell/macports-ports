@@ -4,7 +4,7 @@ PortSystem          1.0
 PortGroup           python 1.0
 
 name                py-signxml
-version             5.4.1
+version             5.5.2
 revision            0
 
 license             Apache-2
@@ -19,9 +19,9 @@ homepage            https://github.com/XML-Security/signxml
 supported_archs     noarch
 platforms           {darwin any}
 
-checksums           rmd160  d77e0775a62398333d22ef4904852ee978729dfd \
-                    sha256  81c0847d6d3b874be8e6e371f6be8e099cd4f86cc8ca8ac875df09ecb9eb7d17 \
-                    size    1741924
+checksums           rmd160  3c4bd12fbb1e9cab1f42f5d6e45d5341b3bbe23a \
+                    sha256  03b0dab2262bd9e5f0d80c246d1d8499c538fe9efa267ea43aa636f9bec1edb1 \
+                    size    1782982
 
 python.versions     311 312 313 314 315
 
