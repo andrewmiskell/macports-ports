@@ -3,7 +3,7 @@
 PortSystem          1.0
 
 name                claude-code
-version             2.1.354
+version             2.1.356
 revision            0
 
 categories          llm
@@ -26,14 +26,14 @@ platforms           {darwin any >= 22}
 
 if {${configure.build_arch} eq "x86_64"} {
     set arch_classifier x64
-    checksums    rmd160  061fa94fd86b81db06bb555041578b5f9ee466ff \
-                 sha256  671920b2761e3bb95c2c2392d7500e1452d49662102b76c9e1125dbd00adf479 \
-                 size    318132368
+    checksums    rmd160  cc7ba75c6cbddd5f1b2437852e5b7dfdfb56dbb8 \
+                 sha256  7ea2cced258ba38229d4dc640c134ab3b3b31e93bb848445cc8509f7544873a6 \
+                 size    318165392
 } elseif {${configure.build_arch} eq "arm64"} {
     set arch_classifier arm64
-    checksums    rmd160  1fe763d502e6a7639d4e32f7b86d65ff2fca2a46 \
-                 sha256  249230c523fc20284f09e5f944511769cc4662a0e5799b37dbe545bd8d887618 \
-                 size    339628400
+    checksums    rmd160  ac5e1d58f2ee24c944f2cc16c7249dcae6f92191 \
+                 sha256  6e3536ff43e92a74117c7cd83fabdcbc48e9cabdc95eec742eb73c231e262f7d \
+                 size    339644816
 } else {
     set arch_classifier unsupported_arch
     distfiles
